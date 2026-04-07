@@ -1,59 +1,61 @@
-#home {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    color: #70a333;
+:root {
+    --c1: #70a333;
+    --bg1: #252525;
 }
 
-#home-title {
-    display: flex;
-    align-items: center;
-    gap: 0.5rem;
+/* App */
+#app {
+    width: 30rem;
+    padding: 0.1rem;
+    border: 1px solid var(--border-c);
 }
 
-#home-title img {
-    width: 3rem;
-    height: 3rem;
-    object-fit: contain;
-}
-
-#home-title h1 {
-    font-size: 3.7rem;
-}
-
-#home span {
+/* Display */
+#display {
+    height: 20rem;
     width: 100%;
-    max-width: 25rem;
-    font-size: 1.2rem;
-}
-
-#count-btn {
-    height: 2.5rem;
-    border: none;
-    border-radius: 0.5rem;
+    overflow: auto;
+    outline: 1px solid var(--c1);
     padding: 0.5rem;
-    background-color: #70a333;
-    color: #effcdf;
-    font-size: 1rem;
-    cursor: pointer;
+    font-size: 1.5rem;
 }
 
-#count-btn:hover {
-    background-color: #66952d;
+#display::-webkit-scrollbar {
+    display: none;
 }
 
-#count-btn:active {
-    transform: scale(0.95);
-    background-color: #4d6f1b;
+/* Bottom Tools */
+#bottomTools {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    margin-top: 0.5rem;
+    margin-bottom: 0.2rem;
 }
 
-#theme-btn {
-    position: fixed;
-    top: 0.5rem;
-    right: 0.5rem;
+/* PageBtns */
+#pagebtns {
+    display: flex;
+    gap: 0.2rem;
+}
+
+.pagebtn {
+    height: 2rem;
+    width: 2rem;
     border: none;
-    background-color: transparent;
-    color: #70a333;
-    font-size: 1.2rem;
+    border-radius: 0.2rem;
+    background-color: var(--bg1);
+    color: var(--c1);
     cursor: pointer;
+}
+
+.pagebtn:hover {
+    background-color: var(--c1);
+    color: var(--bg1);
+    font-size: 1rem;
+    font-weight: bold;
+}
+
+.pagebtn:active {
+    scale: 0.9;
 }
